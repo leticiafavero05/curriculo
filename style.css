@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E2EBED;
+    color: #161c30;
+    font-family: "cabin", sans-serif;
+    font-weight: 400;
+}
+
+header {
+    padding: 2rem;
+    background-color: #273B5B;
+    color: #E2EBED;
+    text-align:left;
+}
+
+main {
+    padding: 2rem;
+    display:flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+img {
+    width: 5rem;
+    border-radius: 5px;
+}
+
+.card {
+    background-color: transparent;
+    border: 0.5rem solid #161c30;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+}
+
